@@ -1,0 +1,8 @@
+1. Copy the folder "ffmpeg" to C:\ffmpeg.
+2. In the window search and type "Edit the system environment variables".
+3. Click on "Edit the system environment variables".
+4. In the System Properties window, click "Environment Variables".
+5. Under System Variables, select Path and then click Edit.
+6. Click New.
+7. Enter C:\ffmpeg\bin.
+8. Click OK to save and close all windows.

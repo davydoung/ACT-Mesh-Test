@@ -1,0 +1,6 @@
+clicking_threshold = 7
+torque_threshold = 0.4
+cw_variance_threshold = 0.001
+ccw_variance_threshold = 0.001
+yaxis_min = 0      
+yaxis_max = 0.25  
